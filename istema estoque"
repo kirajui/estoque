@@ -1,0 +1,8 @@
+core.repositoryformatversion=0
+core.filemode=true
+core.bare=false
+core.logallrefupdates=true
+remote.origin.url=https://github.com/kirajui/estoque.git
+remote.origin.fetch=+refs/heads/*:refs/remotes/origin/*
+user.name=kirajui 
+user.email=kirajui8282@gmail.com
